@@ -14,10 +14,10 @@
 ### Introduce CMake
 * **Introduction**  
  CMake為「cross platform make」的縮寫，以下介紹幾個特點：
-* Open-source
-* 支援不同平台
-* 可將Build和原本程式碼分開。不分開稱為in-place build，而分開的情況稱為out-place build。out-place build的附加功能就是同樣一包套件可以同時編譯成不同平台的binary並且分別放在不同的目錄中。
-* 支援cache加快編譯速度。
+- Open-source
+- 支援不同平台
+- 可將Build和原本程式碼分開。不分開稱為in-place build，而分開的情況稱為out-place build。out-place build的附加功能就是同樣一包套件可以同時編譯成不同平台的binary並且分別放在不同的目錄中。
+- 支援cache加快編譯速度。
 
 * **Related parts of our lab**  
  contents  
