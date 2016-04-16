@@ -1,0 +1,36 @@
+# Lab7 Preview Report 
+### Topics
+* Introduce Profiler
+* Introduce Source code debugger 
+* Introduce System Emulator 
+
+### Introduce profiler 效能分析工具
+* **Introduction**  
+ 
+* **Related parts of our lab**  
+ contents  
+* **Questions about the topic or our lab**
+ contents   
+
+### Introduce Source code debugger
+* **Introduction**  
+ contents 
+* **Related parts of our lab**  
+ contents  
+* **Questions about the topic or our lab**
+ contents 
+
+### Introduce System Emulator
+* **Introduction**  
+ contents 
+* **Related parts of our lab**  
+ contents  
+* **Questions about the topic or our lab**
+ contents 
+
+### Reference
+* **Profiler**
+ http://coolshell.cn/articles/2967.html
+
+第一次接觸，英文看不懂，需要中文資料
+查資料時，會查到許多名詞，其實他們指的視同一個東西，或是容易把不同的東西搞混，例如編譯器根效能分析工具
