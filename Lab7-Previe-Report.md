@@ -6,7 +6,7 @@
 
 ### Introduce profiler 效能分析工具
 * **Introduction**  
- 
+ 程式執行時，有90%的時間花在10%的代碼上，因此，怎麼把原始碼翻譯成目標碼將會決定一個程式的效能。
 * **Related parts of our lab**  
  contents  
 * **Questions about the topic or our lab**
