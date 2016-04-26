@@ -11,12 +11,12 @@
 
 ### Introduce GPIO & I2C
 * **Introduction**  
- GPIO: General purpose input/output可以分
-1.alternative function: 需要另外的driver來控制，如camera, hdmi, keypad.
-2.GPI: 從外部給CPU訊號。例如，EC控制power button，按下後，EC將GPI拉到high，CPU接受到high後，trigger wakeup source，之後系統繼續。
-3.GPO: 從CPU發出訊號。同樣的例子，EC也控制LED，當系統進入suspend，把某個接到EC的GPO拉成low，EC收到後，LED會變成橘色。
+ GPIO: General purpose input/output可以分 
+1.alternative function: 需要另外的driver來控制，如camera, hdmi, keypad. 
+2.GPI: 從外部給CPU訊號。例如，EC控制power button，按下後，EC將GPI拉到high，CPU接受到high後，trigger wakeup source，之後系統繼續。 
+3.GPO: 從CPU發出訊號。同樣的例子，EC也控制LED，當系統進入suspend，把某個接到EC的GPO拉成low，EC收到後，LED會變成橘色。 
 
-I2C: Inter-Integrated Circuit，中文叫作積體電路匯流排，是內部整合電路的稱呼，是一種串列通訊匯流排，使用多主從架構，由飛利浦公司在 1980 年代為了讓主機板、嵌入式系統或手機用以連接低速週邊裝置而發展。
+  I2C: Inter-Integrated Circuit，中文叫作積體電路匯流排，是內部整合電路的稱呼，是一種串列通訊匯流排，使用多主從架構，由飛利浦公司在 1980 年代為了讓主機板、嵌入式系統或手機用以連接低速週邊裝置而發展。
 
 
 ### Reference
@@ -25,5 +25,5 @@ I2C: Inter-Integrated Circuit，中文叫作積體電路匯流排，是內部整
 * **GPIO**
   http://kezeodsnx.pixnet.net/blog/post/30257192-%E6%88%91%E6%89%80%E7%9F%A5%E9%81%93%E7%9A%84gpio
 * **I2C**
-  https://zh.wikipedia.org/wiki/I%C2%B2C
+  https://zh.wikipedia.org/wiki/I%C2%B2C 
   http://jyhshin3.blogspot.tw/2009/04/ic-inter-integrated-circuit.html
